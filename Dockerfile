@@ -1,7 +1,7 @@
 FROM minio/minio:latest
 
 # Optional: Set a working directory
-WORKDIR /data
+WORKDIR /mnt/minio-data
 
 # Expose MinIO ports
 EXPOSE 9000
